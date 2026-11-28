@@ -1,5 +1,5 @@
 ### Hi, I'm Siddarth! 👋
-I'm a Computer Science Undergrad.
+I'm a Computer Science Undergrad.  
 📫 Reach me at: pranavsiddarth17@gmail.com
 
 <!--
