@@ -1,4 +1,6 @@
-## Hi there 👋
+### Hi, I'm Siddarth! 👋
+I'm a Computer Science Undergrad.
+📫 Reach me at: pranavsiddarth17@gmail.com
 
 <!--
 **PranavSiddarth/PranavSiddarth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
